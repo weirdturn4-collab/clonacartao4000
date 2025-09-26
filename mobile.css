@@ -1,0 +1,44 @@
+/* Ajustes para celulares...? */
+body {
+    padding: 20px;
+    background-image: url(imagens/fundo_02.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+* { -webkit-tap-highlight-color: transparent;}
+
+body::-webkit-scrollbar {
+    display: none;
+}
+
+.imagem_redonda {
+    width: 180px;
+    height: 180px;
+    border: 2px solid rgb(255, 255, 255);
+    margin-top: 20px;
+}
+
+
+.titulo a {
+    font-size: 20px;
+}
+
+
+.importante {
+    padding: 10px 15px;
+    font-size: 16px;
+    max-width: 90%;
+}
+
+
+.socials {
+    justify-content: center;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.socials img {
+    width: 55px;
+    height: 55px;
+}

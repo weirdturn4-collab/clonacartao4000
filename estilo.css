@@ -1,0 +1,97 @@
+body {
+    background-image: url(imagens/fundo03.jpg);
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-size: cover;
+
+    color: rgb(255, 255, 255);
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding: 50px;
+
+}
+
+body::-webkit-scrollbar {
+    display: none;
+}
+
+.elemento-rolavel::-webkit-scrollbar {
+    display: none;
+}
+
+/* Imagem de perfil redonda */
+.imagem_redonda {
+    border-radius: 50%;
+    object-fit: cover;
+    width: 300px;
+    height: 300px;
+    transition: transform 0.3s ease;
+
+    border: 1.5px solid #fdfdfc;
+    box-shadow: 0px 0px 15px rgb(0, 0, 0, 0.8);
+}
+
+/* Hover certo? */
+.imagem_redonda:hover {
+    transform: scale(1.1);
+}
+
+/* Link do título */
+.titulo a {
+    color: #ae2a2a;
+    text-decoration: none;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+/* Hover no título */
+.titulo a:hover {
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+}
+
+/* Botões */
+.importante {
+    margin: 20px auto;
+    background-color: #b83400;
+    padding: 15px 30px;
+    border-radius: 10px;
+    max-width: 550px;
+    text-align: center;
+    font-weight: bold;
+    transition: transform 0.5s;
+}
+
+.importante a {
+    color: #fff;
+    text-decoration: none;
+    display: block;
+}
+
+.importante:hover {
+    background-color: black;
+    transform: scale(1.055);
+}
+
+.importante:hover a {
+    color: #b83400;
+}
+
+/* Ícones */
+.socials {
+    margin-top: 30px;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+
+.socials img {
+    width: 90px;
+    height: 90px;
+    transition: transform 0.2s;
+}
+
+
+.socials img:hover {
+    transform: scale(1.2);
+}
